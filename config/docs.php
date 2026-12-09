@@ -2,6 +2,7 @@
 
 $candidates = array_filter([
     env('DOCS_PATH'),
+    base_path('documentation'),
     base_path('../documentation'),
     base_path('../tonka/documentation'),
     base_path('docs'),
@@ -17,5 +18,5 @@ foreach ($candidates as $candidate) {
 }
 
 return [
-    'path' => $path ?? base_path('../documentation'),
+    'path' => $path ?? base_path('documentation'),
 ];
