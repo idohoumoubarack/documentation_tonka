@@ -275,3 +275,5 @@ $rows = DB::table('tasks')->where('completed', 0)->get();
 ---
 
 [⬅ Validation](06-validation.md) · [Index](README.md) · [Suivant : vues et templates ➡](08-vues-et-templates.md)
+
+*Réalisation : IDOHOU Moubarack A.*

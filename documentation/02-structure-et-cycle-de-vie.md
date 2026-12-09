@@ -236,3 +236,5 @@ Avec `php -S`, lorsqu'un `Fatal error` survient **après** l'envoi des en-têtes
 ---
 
 [⬅ Installation et configuration](01-installation-et-configuration.md) · [Index](README.md) · [Suivant : routage ➡](03-routage.md)
+
+*Réalisation : IDOHOU Moubarack A.*

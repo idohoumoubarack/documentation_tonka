@@ -297,3 +297,5 @@ return view('tasks/show', ['task' => $task]);
 ---
 
 [⬅ Middlewares](04-middlewares.md) · [Index](README.md) · [Suivant : validation ➡](06-validation.md)
+
+*Réalisation : IDOHOU Moubarack A.*

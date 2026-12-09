@@ -185,3 +185,5 @@ La page d'accueil du kit n'utilise aucun composant `Link` d'Inertia : elle ne co
 | Assets | `http://localhost:5173/resources/js/main.tsx`, `.../resources/css/app.css` (200) |
 | Version | Change à chaque requête (défaut) |
 | Fatal de fin de réponse | Présent sur les réponses non-Inertia (défaut) |
+
+*Réalisation : IDOHOU Moubarack A.*

@@ -221,3 +221,5 @@ session('errors');
 ---
 
 [⬅ Vues](08-vues-et-templates.md) · [Index](README.md) · [Suivant : API REST ➡](10-api-rest.md)
+
+*Réalisation : IDOHOU Moubarack A.*

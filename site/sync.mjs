@@ -17,6 +17,7 @@ const hero = `<div class="doc-hero">
     <span>PHP 8.5.10</span>
     <span>MariaDB 10.4</span>
     <span>Vérifié les 3 et 4 décembre 2026</span>
+    <span>Réalisation : IDOHOU Moubarack A.</span>
   </div>
   <div class="doc-hero__actions">
     <a class="doc-hero__button doc-hero__button--brand" href="/01-installation-et-configuration.html">Commencer</a>

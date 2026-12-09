@@ -212,3 +212,5 @@ Le projet de référence utilise Tailwind via CDN et un `public/logo.svg`, sans 
 ---
 
 [⬅ ORM](07-orm-entites-et-modeles.md) · [Index](README.md) · [Suivant : authentification JWT ➡](09-authentification-jwt.md)
+
+*Réalisation : IDOHOU Moubarack A.*

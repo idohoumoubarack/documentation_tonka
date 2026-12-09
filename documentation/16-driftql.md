@@ -370,3 +370,5 @@ Le client est initialisé une fois dans `main.tsx` avec `driftql.config.ts` (URL
 | 8 | Mot de passe stocké en clair | aucune règle de hachage dans le pont | Écriture |
 | 9 | Fatal « no active transaction » après update | double clôture de transaction | Écriture |
 | 10 | Fatal `componentData` après chaque réponse | adaptateur Inertia | Réponses |
+
+*Réalisation : IDOHOU Moubarack A.*

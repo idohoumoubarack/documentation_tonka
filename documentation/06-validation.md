@@ -338,3 +338,5 @@ POST /api/tasks {}                            → 422
 ---
 
 [⬅ Contrôleurs](05-controleurs-requetes-reponses.md) · [Index](README.md) · [Suivant : ORM ➡](07-orm-entites-et-modeles.md)
+
+*Réalisation : IDOHOU Moubarack A.*

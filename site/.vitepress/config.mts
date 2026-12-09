@@ -154,8 +154,8 @@ export default defineConfig({
     externalLinkIcon: true,
     footer: {
       message:
-        'Documentation vérifiée à l’exécution les 3 et 4 décembre 2026 · Tonka 3.4.3.',
-      copyright: 'Publié sous licence MIT, comme Tonka.'
+        'Documentation vérifiée à l’exécution les 3 et 4 décembre 2026 · Tonka 3.4.3.<br>Réalisation : IDOHOU Moubarack A.',
+      copyright: '© 2026 IDOHOU Moubarack A. — Publié sous licence MIT, comme Tonka.'
     },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/clicalmani/tonka' }

@@ -265,3 +265,5 @@ Deux approches :
 ---
 
 [⬅ Routage](03-routage.md) · [Index](README.md) · [Suivant : contrôleurs, requêtes, réponses ➡](05-controleurs-requetes-reponses.md)
+
+*Réalisation : IDOHOU Moubarack A.*

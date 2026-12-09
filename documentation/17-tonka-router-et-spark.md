@@ -160,3 +160,5 @@ Le défaut 1 n'est pas seulement cosmétique : un double slash change l'URL cano
 2. Après une navigation Inertia, appeler `Spark.sync(page)` ou utiliser `useCurrentRoute()` dans un composant persistant (barre de navigation, fil d'Ariane).
 3. Ne jamais coder une URL en dur : `route('home')` échoue proprement (`#` + message console) si la route n'est pas exposée, ce qui rend visible une erreur de configuration Spark.
 4. Restreindre `only` au strict nécessaire : le payload est public (il est présent dans le HTML) et révèle les URI des routes autorisées.
+
+*Réalisation : IDOHOU Moubarack A.*

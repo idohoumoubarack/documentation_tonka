@@ -311,3 +311,5 @@ return response()->json([
 ---
 
 [⬅ JWT](09-authentification-jwt.md) · [Index](README.md) · [Suivant : console CLI ➡](11-console-cli.md)
+
+*Réalisation : IDOHOU Moubarack A.*

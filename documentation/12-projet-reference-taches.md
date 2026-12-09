@@ -284,3 +284,5 @@ curl -i -b cookies.txt -X POST $BASE/tasks --data-urlencode "csrf_token=$TOKEN" 
 ---
 
 [⬅ CLI](11-console-cli.md) · [Index](README.md) · [Suivant : défauts et correctifs ➡](13-defauts-constates-et-correctifs.md)
+
+*Réalisation : IDOHOU Moubarack A.*

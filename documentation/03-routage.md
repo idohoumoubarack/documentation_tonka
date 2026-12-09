@@ -275,3 +275,5 @@ Voir chapitre 4 pour la résolution des alias.
 ---
 
 [⬅ Structure et cycle de vie](02-structure-et-cycle-de-vie.md) · [Index](README.md) · [Suivant : middlewares ➡](04-middlewares.md)
+
+*Réalisation : IDOHOU Moubarack A.*

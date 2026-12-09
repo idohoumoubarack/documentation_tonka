@@ -5,6 +5,8 @@
 > Contrairement à la documentation historique (`docs/`, générée pour des versions antérieures), **chaque comportement décrit ici a été exécuté** sur une application réelle : le projet de tâches livré avec ce manuel.
 >
 > Date de vérification : **3–4 décembre 2026** (partie 1 : noyau Tonka ; partie 2 : kit Astro).
+>
+> Réalisation : **IDOHOU Moubarack A.**
 
 ---
 

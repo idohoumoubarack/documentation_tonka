@@ -235,3 +235,5 @@ php -S localhost:8000 server.php
 ---
 
 [⬅ Index](README.md) · [Suivant : structure et cycle de vie ➡](02-structure-et-cycle-de-vie.md)
+
+*Réalisation : IDOHOU Moubarack A.*

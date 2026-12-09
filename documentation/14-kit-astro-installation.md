@@ -162,3 +162,5 @@ Preuve observée : après la première forme, un second appel renvoyait `{"sessi
 8. Aucun message d'erreur dans la console du navigateur (hors avertissements React DevTools).
 
 Si `GET /` renvoie 200 mais que la page est blanche, lire le **terminal PHP** : Tonka peut renvoyer un statut 200 tout en imprimant une erreur fatale dans le corps de la réponse (voir chapitre 15, §15.5).
+
+*Réalisation : IDOHOU Moubarack A.*

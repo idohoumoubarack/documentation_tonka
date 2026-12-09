@@ -244,3 +244,5 @@ Pour rester exact, voici ce qui n'a **pas** été exercé :
 - les relations DriftQL (`withs`, `joins`, clés `Ressource.attribut`).
 
 Ces points sont documentés à partir du code source, mais ne sont pas couverts par une exécution.
+
+*Réalisation : IDOHOU Moubarack A.*
